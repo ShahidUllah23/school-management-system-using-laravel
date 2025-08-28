@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" class="body-full-height">
+
+<head>
+    <!-- META SECTION -->
+    <title>Forgot Your Password</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <!-- END META SECTION -->
+
+    <!-- CSS INCLUDE -->
+    <link rel="stylesheet" type="text/css" id="theme" href="{{ asset('css/theme-default.css') }}" />
+    <!-- EOF CSS INCLUDE -->
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="login-box animated fadeInDown">
+            <div class="login-logo"></div>
+            <div class="login-body">
+                <div class="login-title"><strong>Forgot Your Password</strong> </div>
+
+                <form action="" method="post" class="form-horizontal" autocomplete="off">
+                    @csrf
+
+                    <div class="form-group">
+                        <div class="col-md-12">
+                            <input type="email" name="email" class="form-control" placeholder="E-mail" autocomplete="off" required />
+                        </div>
+                    </div>
+
+                    
+
+                    <div class="form-group">
+                        <div class="col-md-6">
+                            <a href="{{url('/')}}" class="btn btn-link btn-block">login?</a>
+                        </div>
+                        <div class="col-md-6">
+                            <button type="submit" class="btn btn-info btn-block">Forgot</button>
+                        </div>
+                    </div>
+
+                    <div class="login-subtitle">
+                        Don't have an account yet? <a href="#">Create an account</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="login-footer">
+                <div class="pull-left">
+                    &copy; {{ date('Y') }} Management System
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
